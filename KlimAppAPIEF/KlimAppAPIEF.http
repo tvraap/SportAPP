@@ -1,0 +1,12 @@
+GET https://localhost:7000/api/walls
+
+GET https://localhost:7000/api/routes?wallId=1
+POST https://localhost:7000/api/walls
+Content-Type: application/json
+
+{ "name": "Overhang", "height": 12 }
+
+POST https://localhost:7000/api/routes
+Content-Type: application/json
+
+{ "name": "Spinnenweb", "grade": "6a", "color": "Rood", "wallId": 1 }
